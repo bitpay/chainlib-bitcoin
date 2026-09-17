@@ -30,7 +30,7 @@
     "leveldown": "^1.2.2",
     "levelup": "^1.1.1",
     "libbitcoinconsensus": "^0.0.3",
-    "lodash": "^3.5.0",
+    "lodash": "^4.18.1",
     "memdown": "^1.0.0"
   },
   "devDependencies": {
